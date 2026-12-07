@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>GymFlow</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <h1>🏋️ GymFlow</h1>
+        <span id="estado">Verificando conexiones…</span>
+    </header>
+    <nav id="tabs"></nav>
+    <main>
+        <section id="crud">
+            <h2 id="titulo"></h2>
+            <p id="badge"></p>
+            <form id="form"></form>
+            <div id="msg"></div>
+            <div class="scroll">
+                <table id="tabla"></table>
+            </div>
+        </section>
+        <section id="resumen" hidden>
+            <h2>Resumen integrado del socio</h2>
+            <input id="resId" type="number" placeholder="ID del socio">
+            <button id="btnRes">Consultar</button>
+            <div id="resOut"></div>
+        </section>
+    </main>
+    <script src="app.js"></script>
+</body>
+
+</html>

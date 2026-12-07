@@ -1,0 +1,158 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, sans-serif;
+    margin: 0;
+    background: #f4f6f8;
+    color: #222;
+}
+
+header {
+    background: #1f2937;
+    color: #fff;
+    padding: 14px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 1.4rem;
+}
+
+#estado {
+    font-size: .85rem;
+}
+
+nav {
+    display: flex;
+    gap: 6px;
+    padding: 12px 24px 0;
+    flex-wrap: wrap;
+}
+
+nav button {
+    padding: 10px 16px;
+    border: 0;
+    border-radius: 8px 8px 0 0;
+    background: #d1d5db;
+    cursor: pointer;
+}
+
+nav button.on {
+    background: #fff;
+    font-weight: 700;
+}
+
+main {
+    background: #fff;
+    margin: 0 24px 24px;
+    padding: 20px;
+    border-radius: 0 8px 8px 8px;
+}
+
+form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: flex-end;
+    margin-bottom: 12px;
+}
+
+label {
+    display: flex;
+    flex-direction: column;
+    font-size: .85rem;
+    gap: 4px;
+}
+
+input,
+textarea {
+    padding: 8px;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    min-width: 160px;
+}
+
+button {
+    padding: 8px 14px;
+    border: 0;
+    border-radius: 6px;
+    background: #2563eb;
+    color: #fff;
+    cursor: pointer;
+}
+
+td button:last-child {
+    background: #dc2626;
+}
+
+.scroll {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: .9rem;
+}
+
+th,
+td {
+    border-bottom: 1px solid #e5e7eb;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background: #f3f4f6;
+}
+
+.supa {
+    color: #059669;
+}
+
+.mongo {
+    color: #16a34a;
+}
+
+.tag {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: .75rem;
+    color: #fff;
+}
+
+.tag.supa {
+    background: #3ecf8e;
+    color: #064e3b;
+}
+
+.tag.mongo {
+    background: #00684a;
+    color: #fff;
+}
+
+.card {
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 12px;
+    margin: 12px 0;
+}
+
+#msg {
+    margin: 8px 0;
+    font-weight: 600;
+}
+
+.err {
+    color: #dc2626;
+}
+
+.ok {
+    color: #059669;
+}
